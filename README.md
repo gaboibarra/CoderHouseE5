@@ -84,10 +84,27 @@ En la raíz del proyecto:
 
 ```powershell
 py -3.12 -m venv .venv
+```
+<img width="886" height="76" alt="image" src="https://github.com/user-attachments/assets/258328a0-08ae-458a-9704-bdfc44eda093" />
+
+
+```powershell
 .\.venv\Scripts\Activate.ps1
+```
+<img width="886" height="73" alt="image" src="https://github.com/user-attachments/assets/672bb207-cf99-4da3-bc24-44fde49fdf4a" />
+
+
+```powershell
 python -m pip install -r requirements.txt
+```
+<img width="886" height="268" alt="image" src="https://github.com/user-attachments/assets/6eb9f0ff-0d60-4014-b9ec-1893b4821334" />
+
+
+```powershell
 python --version
 ```
+<img width="886" height="75" alt="image" src="https://github.com/user-attachments/assets/c7e89374-4c61-4990-ace0-087c022376f3" />
+
 
 **Entorno virtual activado:**
 
