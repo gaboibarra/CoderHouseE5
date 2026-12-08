@@ -137,7 +137,8 @@ python main.py --thread-id prueba-ana --question "¿Cuántos pedidos hizo Ana Ga
 
 Respuesta final: Ana García realizó tres pedidos por un total de ARS 14.500.
 
-![Dos llamadas autónomas a herramientas](docs/capturas/03_consulta_multiherramienta.png)
+<img width="886" height="172" alt="image" src="https://github.com/user-attachments/assets/005d2635-31d7-445c-88f7-620422f9a6a7" />
+
 
 Esto evidencia el requisito de **razonamiento multi-paso**. El agente debió obtener el identificador antes de consultar los pedidos.
 
@@ -148,10 +149,10 @@ Después de completar la consulta anterior, ejecutar un comando distinto, conser
 ```powershell
 python main.py --thread-id prueba-ana --question "¿Y cuál fue su último pedido y en qué estado está?"
 ```
+<img width="886" height="103" alt="image" src="https://github.com/user-attachments/assets/98617a9f-b735-4c9c-b489-ed2bcc9b5b53" />
+
 
 **Resultado observado:** el agente retomó el contexto de Ana García y respondió que su último pedido era `PED-102-003`, del **29 de noviembre de 2026**, en estado **«en preparación»**. No fue necesario repetir el nombre.
-
-![Recuperación de contexto con el mismo thread_id](docs/capturas/04_memoria_persistente.png)
 
 Para ensayar aislamiento, repetí una pregunta de seguimiento con un `thread_id` nuevo y comprobá que no reutilice el contexto del hilo anterior.
 
