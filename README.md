@@ -47,7 +47,7 @@ Pregunta + thread_id
     │         │               │
   Llama     Termina           │
  herramienta   │              │
-    │         ▼               │
+    │          ▼              │
     ▼     Respuesta final     │
   ToolNode                    │
     │                         │
