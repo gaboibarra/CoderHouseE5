@@ -196,8 +196,6 @@ python -m pytest -v
 <img width="886" height="346" alt="image" src="https://github.com/user-attachments/assets/0d09978d-0d68-4d25-b4f7-bf8c08401265" />
 
 
-Se configuró `asyncio_default_fixture_loop_scope = "function"` en `pyproject.toml` para evitar una advertencia de `pytest-asyncio`. Esta pequeña modificación requiere una nueva ejecución de pytest para confirmar que la advertencia desapareció; el resultado de **9 aprobadas** corresponde a la ejecución anterior.
-
 ## 10. Seguridad y limitaciones
 
 - **No** subir `.env`, claves de API, `.venv/`, `state/` ni archivos SQLite.
