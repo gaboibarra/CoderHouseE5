@@ -183,8 +183,6 @@ python main.py --thread-id error-cliente-999 --question "Buscá los pedidos del 
 
 <img width="886" height="125" alt="image" src="https://github.com/user-attachments/assets/528a6d25-3b95-4b17-8cfd-59b665d71870" />
 
-**Interpretación:** se verificó el manejo de un error devuelto por una herramienta y la solicitud de aclaración, una de las alternativas aceptadas por la consigna para el ciclo de retorno. Esta prueba **no demuestra un segundo intento automático**, porque el agente no disponía de datos suficientes para realizarlo.
-
 El límite `RECURSION_LIMIT=10` reduce el riesgo de ciclos interminables; no garantiza recuperación de cualquier fallo de red o API.
 
 ## 9. Pruebas automatizadas
