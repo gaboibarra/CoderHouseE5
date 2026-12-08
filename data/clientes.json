@@ -1,0 +1,5 @@
+[
+  {"cliente_id": 102, "nombre": "Ana García", "email": "ana@example.test"},
+  {"cliente_id": 103, "nombre": "Bruno López", "email": "bruno@example.test"},
+  {"cliente_id": 104, "nombre": "Carla Méndez", "email": "carla@example.test"}
+]

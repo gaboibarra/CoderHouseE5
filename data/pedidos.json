@@ -1,0 +1,7 @@
+[
+  {"pedido_id":"PED-102-001","cliente_id":102,"fecha":"2026-11-02","total":4200,"estado":"entregado"},
+  {"pedido_id":"PED-102-002","cliente_id":102,"fecha":"2026-11-18","total":3700,"estado":"entregado"},
+  {"pedido_id":"PED-102-003","cliente_id":102,"fecha":"2026-11-29","total":6600,"estado":"en preparación"},
+  {"pedido_id":"PED-103-001","cliente_id":103,"fecha":"2026-11-20","total":9800,"estado":"enviado"},
+  {"pedido_id":"PED-104-001","cliente_id":104,"fecha":"2026-11-10","total":2400,"estado":"entregado"}
+]

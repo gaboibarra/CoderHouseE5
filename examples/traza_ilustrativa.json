@@ -1,0 +1,22 @@
+{
+  "tipo": "ejemplo_ilustrativo_no_ejecutado",
+  "nota": "NO es una ejecución real. Ejecutar python demo.py para generar examples/traza_real.json",
+  "thread_id": "demo-e5",
+  "turnos": [
+    {
+      "pregunta": "¿Cuántos pedidos hizo Ana García y cuál fue el importe total?",
+      "eventos": [
+        {"tipo": "usuario", "contenido": "¿Cuántos pedidos hizo Ana García y cuál fue el importe total?"},
+        {"tipo": "llamada_herramienta", "llamadas": [{"herramienta": "buscar_cliente", "argumentos": {"nombre": "Ana García"}}]},
+        {"tipo": "herramienta_resultado", "herramienta": "buscar_cliente", "contenido": {"ok": true, "clientes": [{"cliente_id": 102, "nombre": "Ana García"}]}},
+        {"tipo": "llamada_herramienta", "llamadas": [{"herramienta": "buscar_pedidos", "argumentos": {"cliente_id": 102}}]},
+        {"tipo": "herramienta_resultado", "herramienta": "buscar_pedidos", "contenido": {"ok": true, "cantidad": 3, "total": 14500, "moneda": "ARS"}},
+        {"tipo": "respuesta_agente", "contenido": "Ana García hizo 3 pedidos por un total de ARS 14.500."}
+      ]
+    },
+    {
+      "pregunta": "¿Y cuál fue su último pedido?",
+      "eventos": [{"tipo": "usuario", "contenido": "¿Y cuál fue su último pedido?"}, {"tipo": "respuesta_agente", "contenido": "El último pedido fue PED-102-003, del 29/11/2026, y está en preparación."}]
+    }
+  ]
+}

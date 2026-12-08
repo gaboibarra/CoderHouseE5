@@ -1,0 +1,91 @@
+{
+  "tipo": "traza_de_mensajes_y_herramientas",
+  "nota": "No registra razonamiento interno del modelo.",
+  "timestamp_utc": "2026-12-08T17:20:31.793451+00:00",
+  "thread_id": "demo-e5-final",
+  "turnos": [
+    {
+      "pregunta": "¿Cuántos pedidos hizo Ana García y cuál fue el importe total? Buscá los datos, no supongas el ID.",
+      "eventos": [
+        {
+          "tipo": "usuario",
+          "contenido": "¿Cuántos pedidos hizo Ana García y cuál fue el importe total? Buscá los datos, no supongas el ID."
+        },
+        {
+          "tipo": "llamada_herramienta",
+          "llamadas": [
+            {
+              "herramienta": "buscar_cliente",
+              "argumentos": {
+                "nombre": "Ana García"
+              },
+              "id": "call_59KyJP89fbIyyBUv0tNL0YcU"
+            }
+          ]
+        },
+        {
+          "tipo": "herramienta_resultado",
+          "herramienta": "buscar_cliente",
+          "tool_call_id": "call_59KyJP89fbIyyBUv0tNL0YcU",
+          "contenido": "{\"ok\": true, \"clientes\": [{\"cliente_id\": 102, \"nombre\": \"Ana García\"}]}",
+          "estado": "success"
+        },
+        {
+          "tipo": "llamada_herramienta",
+          "llamadas": [
+            {
+              "herramienta": "buscar_pedidos",
+              "argumentos": {
+                "cliente_id": 102
+              },
+              "id": "call_n9r7hAVzSJhALFl3RS4QewDf"
+            }
+          ]
+        },
+        {
+          "tipo": "herramienta_resultado",
+          "herramienta": "buscar_pedidos",
+          "tool_call_id": "call_n9r7hAVzSJhALFl3RS4QewDf",
+          "contenido": "{\"ok\": true, \"cliente_id\": 102, \"cantidad\": 3, \"total\": 14500, \"moneda\": \"ARS\", \"pedidos\": [{\"pedido_id\": \"PED-102-001\", \"cliente_id\": 102, \"fecha\": \"2026-11-02\", \"total\": 4200, \"estado\": \"entregado\"}, {\"pedido_id\": \"PED-102-002\", \"cliente_id\": 102, \"fecha\": \"2026-11-18\", \"total\": 3700, \"estado\": \"entregado\"}, {\"pedido_id\": \"PED-102-003\", \"cliente_id\": 102, \"fecha\": \"2026-11-29\", \"total\": 6600, \"estado\": \"en preparación\"}], \"ultimo_pedido\": {\"pedido_id\": \"PED-102-003\", \"cliente_id\": 102, \"fecha\": \"2026-11-29\", \"total\": 6600, \"estado\": \"en preparación\"}}",
+          "estado": "success"
+        },
+        {
+          "tipo": "respuesta_agente",
+          "contenido": "Ana García realizó un total de 3 pedidos, con un importe total de 14,500 ARS. Su último pedido fue el 29 de noviembre de 2026, por un monto de 6,600 ARS y se encuentra en preparación."
+        }
+      ]
+    },
+    {
+      "pregunta": "¿Y cuál fue su último pedido y en qué estado está?",
+      "eventos": [
+        {
+          "tipo": "usuario",
+          "contenido": "¿Y cuál fue su último pedido y en qué estado está?"
+        },
+        {
+          "tipo": "llamada_herramienta",
+          "llamadas": [
+            {
+              "herramienta": "buscar_pedido_por_id",
+              "argumentos": {
+                "pedido_id": "PED-102-003"
+              },
+              "id": "call_Medn6KXvXWE1CBWyBfmW3R9V"
+            }
+          ]
+        },
+        {
+          "tipo": "herramienta_resultado",
+          "herramienta": "buscar_pedido_por_id",
+          "tool_call_id": "call_Medn6KXvXWE1CBWyBfmW3R9V",
+          "contenido": "{\"ok\": true, \"pedido\": {\"pedido_id\": \"PED-102-003\", \"cliente_id\": 102, \"fecha\": \"2026-11-29\", \"total\": 6600, \"estado\": \"en preparación\"}, \"moneda\": \"ARS\"}",
+          "estado": "success"
+        },
+        {
+          "tipo": "respuesta_agente",
+          "contenido": "El último pedido de Ana García es el **PED-102-003**, realizado el **29 de noviembre de 2026**, por un total de **6,600 ARS**. Actualmente, se encuentra **en preparación**."
+        }
+      ]
+    }
+  ]
+}

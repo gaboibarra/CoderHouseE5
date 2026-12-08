@@ -1,0 +1,40 @@
+{
+  "tipo": "traza_de_mensajes_y_herramientas",
+  "nota": "No registra razonamiento interno del modelo.",
+  "timestamp_utc": "2026-12-08T17:59:52.040106+00:00",
+  "thread_id": "error-cliente-999",
+  "turnos": [
+    {
+      "pregunta": "Buscá los pedidos del cliente 999. Si no existe, explicá el problema y pedime el dato correcto.",
+      "eventos": [
+        {
+          "tipo": "usuario",
+          "contenido": "Buscá los pedidos del cliente 999. Si no existe, explicá el problema y pedime el dato correcto."
+        },
+        {
+          "tipo": "llamada_herramienta",
+          "llamadas": [
+            {
+              "herramienta": "buscar_pedidos",
+              "argumentos": {
+                "cliente_id": 999
+              },
+              "id": "call_SdTFjU3MTtvWFt4LHshieqXs"
+            }
+          ]
+        },
+        {
+          "tipo": "herramienta_resultado",
+          "herramienta": "buscar_pedidos",
+          "tool_call_id": "call_SdTFjU3MTtvWFt4LHshieqXs",
+          "contenido": "{\"ok\": false, \"error\": \"No existe cliente_id=999. Consultá buscar_cliente.\"}",
+          "estado": "success"
+        },
+        {
+          "tipo": "respuesta_agente",
+          "contenido": "El cliente con ID 999 no existe. Por favor, proporcióname el nombre o apellido del cliente para poder buscarlo correctamente."
+        }
+      ]
+    }
+  ]
+}
