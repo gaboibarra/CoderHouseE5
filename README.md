@@ -153,8 +153,6 @@ python main.py --thread-id prueba-ana --question "¿Y cuál fue su último pedid
 
 **Resultado observado:** el agente retomó el contexto de Ana García y respondió que su último pedido era `PED-102-003`, del **29 de noviembre de 2026**, en estado **«en preparación»**. No fue necesario repetir el nombre.
 
-Para ensayar aislamiento, repetí una pregunta de seguimiento con un `thread_id` nuevo y comprobá que no reutilice el contexto del hilo anterior.
-
 ## 7. Generación de la traza de ejecución
 
 ```powershell
