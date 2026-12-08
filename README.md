@@ -105,20 +105,12 @@ python --version
 ```
 <img width="886" height="75" alt="image" src="https://github.com/user-attachments/assets/c7e89374-4c61-4990-ace0-087c022376f3" />
 
-
-**Entorno virtual activado:**
-
-![Activación del entorno Python](docs/capturas/01_entorno_virtual.png)
-
-**Dependencias instaladas:**
-
-![Instalación de dependencias](docs/capturas/02_dependencias.png)
-
 Crear el archivo local de configuración:
 
 ```powershell
 Copy-Item .env.example .env
 ```
+<img width="886" height="82" alt="image" src="https://github.com/user-attachments/assets/416e4375-dd01-41aa-bb71-669b9cd12f61" />
 
 Editar `.env`:
 
