@@ -161,7 +161,8 @@ python demo.py --thread-id demo-e5-final --output examples/traza_real.json
 
 La ejecución mostró dos turnos con el mismo hilo y creó el archivo `examples/traza_real.json`. En el primero se llamaron `buscar_cliente` y `buscar_pedidos`; en el segundo se consultó `buscar_pedido_por_id`.
 
-<img width="886" height="103" alt="image" src="https://github.com/user-attachments/assets/299a3b28-b8b0-4712-bf51-6592d1df3caf" />
+<img width="886" height="278" alt="image" src="https://github.com/user-attachments/assets/63541910-b461-4d7d-8239-5ae09616dbc3" />
+
 
 La traza registra **eventos observables** (mensajes, llamadas, argumentos y resultados); no contiene supuestos pensamientos internos del modelo.
 
