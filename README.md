@@ -164,9 +164,7 @@ python demo.py --thread-id demo-e5-final --output examples/traza_real.json
 
 La ejecución mostró dos turnos con el mismo hilo y creó el archivo `examples/traza_real.json`. En el primero se llamaron `buscar_cliente` y `buscar_pedidos`; en el segundo se consultó `buscar_pedido_por_id`.
 
-![Traza generada mediante demo.py](docs/capturas/05_traza_real.png)
-
-**Para entregar:** verificá que `examples/traza_real.json` y `examples/traza_error_real.json` existan en tu carpeta local, revisalos y agregalos al commit. El primero debe incluir al menos dos llamadas a herramientas; el segundo, el error controlado y la aclaración. Ambos se generaron en tu computadora y no se reconstruyen a partir de capturas.
+<img width="886" height="103" alt="image" src="https://github.com/user-attachments/assets/299a3b28-b8b0-4712-bf51-6592d1df3caf" />
 
 La traza registra **eventos observables** (mensajes, llamadas, argumentos y resultados); no contiene supuestos pensamientos internos del modelo.
 
@@ -187,7 +185,7 @@ python main.py --thread-id error-cliente-999 --question "Buscá los pedidos del 
 3. Como no tenía el nombre correcto para realizar otra búsqueda, el agente pidió una aclaración: **«El cliente con ID 999 no existe. Por favor, proporcioname el nombre o apellido del cliente para poder buscarlo correctamente.»**
 4. La ejecución guardó la traza observable en `examples/traza_error_real.json`.
 
-![Manejo de error y solicitud de aclaración](docs/capturas/07_manejo_errores.png)
+<img width="886" height="125" alt="image" src="https://github.com/user-attachments/assets/528a6d25-3b95-4b17-8cfd-59b665d71870" />
 
 **Interpretación:** se verificó el manejo de un error devuelto por una herramienta y la solicitud de aclaración, una de las alternativas aceptadas por la consigna para el ciclo de retorno. Esta prueba **no demuestra un segundo intento automático**, porque el agente no disponía de datos suficientes para realizarlo.
 
@@ -201,7 +199,8 @@ python -m pytest -v
 
 **Resultado real: `9 passed in 0.30s`**. Las pruebas cubren las herramientas, errores de datos, normalización de nombres y serialización de trazas. Los tests no invocan el LLM ni demuestran por sí solos el ciclo del grafo; esa evidencia está en las ejecuciones anteriores.
 
-![Nueve pruebas aprobadas](docs/capturas/06_tests.png)
+<img width="886" height="346" alt="image" src="https://github.com/user-attachments/assets/0d09978d-0d68-4d25-b4f7-bf8c08401265" />
+
 
 Se configuró `asyncio_default_fixture_loop_scope = "function"` en `pyproject.toml` para evitar una advertencia de `pytest-asyncio`. Esta pequeña modificación requiere una nueva ejecución de pytest para confirmar que la advertencia desapareció; el resultado de **9 aprobadas** corresponde a la ejecución anterior.
 
