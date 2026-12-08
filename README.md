@@ -74,9 +74,8 @@ Las aristas condicionales deciden si ejecutar herramientas o finalizar. El **LLM
 | `trace_utils.py` | Serializa mensajes, llamadas y resultados observables. |
 | `tests/` | Nueve pruebas locales sin llamadas al proveedor. |
 | `examples/traza_ilustrativa.json` | Ejemplo de formato; **no es una ejecución real**. |
-| `examples/traza_real.json` | Traza real de la demostración multi-paso, generada localmente; incluirla en Git. |
-| `examples/traza_error_real.json` | Traza real de la consulta con cliente inexistente, generada localmente; incluirla en Git. |
-| `docs/capturas/` | Evidencias de ejecución para este README. |
+| `examples/traza_real.json` | Traza real de la demostración multi-paso, generada localmente. |
+| `examples/traza_error_real.json` | Traza real de la consulta con cliente inexistente, generada localmente. |
 
 ## 4. Instalación y configuración (Windows / PowerShell)
 
