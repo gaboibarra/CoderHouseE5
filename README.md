@@ -48,10 +48,10 @@ Pregunta + thread_id
   Llama     Termina           │
  herramienta   │              │
     │         ▼               │
-    ▼     Respuesta final      │
-  ToolNode                     │
-    │                          │
-    └──────────────────────────┘
+    ▼     Respuesta final     │
+  ToolNode                    │
+    │                         │
+    └─────────────────────────┘
 
 SQLite: checkpoints por thread_id
 ```
