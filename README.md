@@ -4,7 +4,7 @@
 
 Este proyecto implementa un agente de consulta de pedidos ficticios que **elige por sí mismo qué herramientas invocar**, vuelve al modelo después de cada ejecución y conserva el historial mediante checkpoints SQLite identificados por `thread_id`. Se entrega el código, un dataset simulado, pruebas automatizadas y una utilidad para exportar las llamadas y los resultados de herramientas como JSON.
 
-> **Evidencia obtenida el 8 de diciembre de 2026:** el agente completó una consulta con **dos llamadas consecutivas a herramientas** (`buscar_cliente` y `buscar_pedidos`), retomó el contexto de Ana García en otro proceso con el mismo `thread_id`, solicitó una aclaración ante un error controlado, generó las trazas `examples/traza_real.json` y `examples/traza_error_real.json` en el equipo de ejecución y aprobó **9 tests en 0,30 s**. Para publicar el repositorio, conservá los dos JSON auténticos generados en tu computadora; sus contenidos no forman parte de este archivo README.
+> **Evidencia obtenida el 8 de diciembre de 2026:** el agente completó una consulta con **dos llamadas consecutivas a herramientas** (`buscar_cliente` y `buscar_pedidos`), retomó el contexto de Ana García en otro proceso con el mismo `thread_id`, solicitó una aclaración ante un error controlado, generó las trazas `examples/traza_real.json` y `examples/traza_error_real.json` en el equipo de ejecución y aprobó **9 tests en 0,30 s**.
 
 ## 1. Criterios de aceptación
 
