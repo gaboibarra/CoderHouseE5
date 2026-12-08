@@ -176,8 +176,6 @@ Las herramientas devuelven un resultado estructurado con `ok: false` cuando una 
 python main.py --thread-id error-cliente-999 --question "Buscá los pedidos del cliente 999. Si no existe, explicá el problema y pedime el dato correcto." --trace examples/traza_error_real.json
 ```
 
-**Secuencia observada el 8 de diciembre de 2026:**
-
 1. El agente seleccionó autónomamente `buscar_pedidos(cliente_id=999)`.
 2. La herramienta devolvió `{"ok": false, "error": "No existe cliente_id=999. Consultá buscar_cliente."}`.
 3. Como no tenía el nombre correcto para realizar otra búsqueda, el agente pidió una aclaración: **«El cliente con ID 999 no existe. Por favor, proporcioname el nombre o apellido del cliente para poder buscarlo correctamente.»**
